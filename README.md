@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📁 Folder Explorer
 
-## Getting Started
+A modern web-based file and folder management system with built-in code editing, user authentication, access control, and activity logging.
 
-First, run the development server:
+## 🚀 Overview
+
+**Folder Explorer** is a web application designed to provide users with a centralized environment for managing files and folders.
+
+The application combines file management, code editing, user authentication, and permission management into a single platform, with a strong focus on usability and security.
+
+## ✨ Features
+
+- **File & Folder Management** – Create, view, edit, and delete files and folders.
+- **User Authentication** – User registration and login functionality.
+- **Built-in Code Editor** – Edit code files directly within the application.
+- **Access Control** – Manage permissions for individual files and folders.
+- **Permission Management** – Control operations such as Read, Write, and Delete.
+- **Logging System** – Record important system activities and events.
+- **Dark UI** – Modern interface featuring a black and dark red color scheme.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | Web application framework |
+| React | User interface |
+| TypeScript | Type-safe development |
+| Prisma ORM | Database management |
+| PostgreSQL | Relational database |
+| Monaco Editor | Code editing |
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js
+- pnpm
+- PostgreSQL
+
+### 1. Clone the repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Abolfazl-Taj/Folder_Explor.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Navigate to the project directory
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cd Folder_Explor
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Install dependencies
 
-## Learn More
+```bash
+pnpm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 4. Configure environment variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Create a `.env` file in the root directory and configure your PostgreSQL database connection and other environment variables required by the application.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 5. Generate Prisma Client
 
-## Deploy on Vercel
+```bash
+pnpm prisma generate
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 6. Run database migrations
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pnpm prisma migrate dev
+```
+
+### 7. Start the development server
+
+```bash
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 🎨 Design
+
+Folder Explorer uses a dark-themed interface with black and dark red accents, creating a modern environment inspired by developer tools and file management applications.
+
+## 🔒 Security
+
+Security is an important part of Folder Explorer. The application includes user authentication and permission-based access control to help protect files and folders from unauthorized operations.
+
+## 📌 Project Goals
+
+The main goal of Folder Explorer is to create an all-in-one platform for file management and code editing while providing flexible access permissions and activity tracking.
+
+## 👨‍💻 Author
+
+**Abolfazl Taj**
+
+GitHub: [@Abolfazl-Taj](https://github.com/Abolfazl-Taj)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
